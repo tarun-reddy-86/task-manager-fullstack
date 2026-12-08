@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Task Manager</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <main class="app">
+    <header>
+      <div class="eyebrow">YOUR PERSONAL WORKSPACE</div>
+      <h1>Task Manager</h1>
+      <p class="subtitle">A little progress each day adds up.</p>
+    </header>
+
+    <form id="task-form" class="task-form">
+      <input id="task-input" type="text" maxlength="160" placeholder="What needs to get done?" autocomplete="off" required>
+      <button type="submit">Add task <span aria-hidden="true">＋</span></button>
+    </form>
+
+    <section class="summary" aria-live="polite">
+      <span id="task-count">Loading tasks…</span>
+      <span id="progress-label"></span>
+    </section>
+    <div class="progress-track"><div id="progress-bar"></div></div>
+
+    <section>
+      <div class="section-heading">
+        <h2>Your tasks</h2>
+        <button id="filter-button" class="filter-button" type="button">Show all</button>
+      </div>
+      <ul id="task-list" class="task-list"></ul>
+      <p id="empty-state" class="empty-state" hidden>No tasks yet. Add your first task above.</p>
+      <p id="message" class="message" role="status"></p>
+    </section>
+    <footer>Built with Flask, SQLite and JavaScript</footer>
+  </main>
+  <script src="{{ url_for('static', filename='app.js') }}"></script>
+</body>
+</html>

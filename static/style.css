@@ -1,0 +1,31 @@
+:root { font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; color: #172033; background: #f3f5fb; }
+* { box-sizing: border-box; }
+body { margin: 0; min-height: 100vh; padding: 48px 18px; background: radial-gradient(circle at 15% 10%, #e4eaff, transparent 35%), #f5f6fa; }
+.app { width: min(100%, 680px); margin: 0 auto; padding: 38px; background: #fff; border: 1px solid #e8eaf1; border-radius: 22px; box-shadow: 0 18px 60px rgba(33, 45, 85, .08); }
+.eyebrow { color: #6474cf; font-size: 11px; font-weight: 800; letter-spacing: .15em; }
+h1 { margin: 10px 0 5px; font-size: clamp(32px, 7vw, 44px); letter-spacing: -.04em; }
+.subtitle { margin: 0; color: #778096; }
+.task-form { display: flex; gap: 10px; margin: 30px 0 22px; }
+input { min-width: 0; flex: 1; padding: 15px 16px; border: 1px solid #dfe3ed; border-radius: 12px; outline: none; font: inherit; }
+input:focus { border-color: #6878dc; box-shadow: 0 0 0 3px #6878dc20; }
+button { border: 0; border-radius: 12px; padding: 0 18px; background: #596bd1; color: white; font: inherit; font-weight: 700; cursor: pointer; }
+button:hover { background: #4658bf; }
+.summary, .section-heading { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.summary { color: #778096; font-size: 13px; }
+#progress-label { color: #596bd1; font-weight: 700; }
+.progress-track { height: 7px; margin: 11px 0 28px; overflow: hidden; border-radius: 99px; background: #edf0f7; }
+#progress-bar { width: 0; height: 100%; border-radius: inherit; background: #596bd1; transition: width .2s; }
+h2 { margin: 0; font-size: 18px; }
+.filter-button { padding: 8px 12px; color: #596bd1; background: #f0f2ff; font-size: 12px; }
+.filter-button:hover { background: #e5e8ff; }
+.task-list { display: grid; gap: 10px; margin: 16px 0 0; padding: 0; list-style: none; }
+.task { display: flex; align-items: center; gap: 12px; padding: 14px; border: 1px solid #edf0f5; border-radius: 13px; }
+.task-title { flex: 1; overflow-wrap: anywhere; }
+.task.completed .task-title { color: #9aa1b1; text-decoration: line-through; }
+.check { width: 20px; height: 20px; flex: 0 0 auto; accent-color: #596bd1; cursor: pointer; }
+.delete-button { padding: 7px 10px; color: #c04c5b; background: #fff0f1; font-size: 12px; }
+.delete-button:hover { background: #ffe2e5; }
+.empty-state { padding: 25px 10px; color: #9299a9; text-align: center; }
+.message { min-height: 20px; color: #c04c5b; font-size: 13px; }
+footer { margin-top: 28px; color: #a0a6b4; font-size: 12px; text-align: center; }
+@media (max-width: 520px) { body { padding: 18px 10px; } .app { padding: 25px 18px; } .task-form { flex-direction: column; } button { min-height: 46px; } }
