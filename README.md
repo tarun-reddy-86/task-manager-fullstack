@@ -1,54 +1,101 @@
-# Task Manager — Full-Stack Flask App
+# 🚀 Task Manager – Full-Stack Web Application
 
-A small full-stack task manager built with HTML, CSS, JavaScript, Python Flask and SQLite.
+A simple and responsive task management application built using **HTML, CSS, JavaScript, Python Flask, and SQLite**.
 
-## Features
-- Add tasks
-- View tasks
-- Mark tasks as complete/incomplete
-- Delete tasks
-- REST API backed by SQLite
+🌐 **Live Demo:** https://task-manager-8vvg.onrender.com
 
-## Run locally
+## ✨ Features
 
-1. Install Python 3.10 or newer.
-2. Create and activate a virtual environment (optional but recommended).
-3. Install dependencies:
+- ➕ Add new tasks
+- 📋 View all tasks
+- ✅ Mark tasks as completed
+- 🗑️ Delete tasks
+- 🔄 Filter active and completed tasks
+- 📊 Track task completion progress
+- 💾 Store tasks using SQLite
 
-   ```bash
-   pip install -r requirements.txt
-   ```
+## 🛠️ Tech Stack
 
-4. Start the application:
+| Technology | Purpose |
+|---|---|
+| HTML | Frontend structure |
+| CSS | Styling and responsive design |
+| JavaScript | Frontend interactions |
+| Python Flask | Backend and REST APIs |
+| SQLite | Database |
+| GitHub | Version control |
+| Render | Cloud deployment |
 
-   ```bash
-   python app.py
-   ```
+## 📁 Project Structure
 
-5. Open http://127.0.0.1:5000
+```text
+task-manager-fullstack/
+│
+├── app.py
+├── requirements.txt
+├── render.yaml
+├── README.md
+│
+├── templates/
+│   └── index.html
+│
+└── static/
+    ├── style.css
+    └── app.js
+```
 
-## API endpoints
+## ⚙️ Run Locally
 
-| Method | Endpoint | Purpose |
+**1. Clone the repository**
+
+```bash
+git clone YOUR_GITHUB_REPOSITORY_URL
+cd task-manager-fullstack
+```
+
+**2. Install dependencies**
+
+```bash
+pip install -r requirements.txt
+```
+
+**3. Start the application**
+
+```bash
+python app.py
+```
+
+**4. Open in your browser**
+
+http://127.0.0.1:5000
+
+## 🔗 REST API Endpoints
+
+| Method | Endpoint | Description |
 |---|---|---|
-| GET | `/api/tasks` | List tasks |
-| POST | `/api/tasks` | Add a task; JSON body: `{"title":"My task"}` |
-| PATCH | `/api/tasks/<id>` | Update completion; JSON body: `{"completed":true}` |
+| GET | `/api/tasks` | Retrieve all tasks |
+| POST | `/api/tasks` | Create a new task |
+| PATCH | `/api/tasks/<id>` | Update task status |
 | DELETE | `/api/tasks/<id>` | Delete a task |
 
-## Deploy on Render
+## ☁️ Deployment
 
-This repository includes `render.yaml`.
+The application is deployed using **Render** and connected to GitHub for deployment.
 
-1. Push the project to a GitHub repository.
-2. Sign in at https://render.com using GitHub.
-3. Choose **New +** → **Blueprint** (or create a **Web Service**).
-4. Select this repository.
-5. If using Blueprint, Render reads `render.yaml`; review and apply.
-6. Wait for the build and open the `.onrender.com` URL.
+- Source Code: GitHub
+- Hosting Platform: Render
+- Deployment Configuration: `render.yaml`
 
-### Important note about free hosting and SQLite
+## ⚠️ Database Note
 
-The app uses a local SQLite database to keep this project simple. On Render's free web service, the local filesystem is ephemeral: the database may be reset when the service restarts or is redeployed. This is suitable for a learning/demo deployment, not reliable permanent storage. For persistent production data, use a managed database such as PostgreSQL and configure its connection URL.
+This project uses SQLite. Render's free service has an ephemeral filesystem, so database records may be lost after certain restarts or redeployments.
 
-Render free services may spin down after inactivity and take a little time to wake up.
+For permanent data storage, a persistent database such as PostgreSQL is recommended.
+
+## 👨‍💻 Author
+
+Developed as a beginner-friendly full-stack web development and cloud deployment project.
+
+---
+
+⭐ If you find this project useful, consider giving the repository a star!
